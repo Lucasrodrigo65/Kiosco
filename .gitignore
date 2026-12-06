@@ -1,0 +1,24 @@
+# Base de datos y copias de seguridad locales
+sistema_negocio.db
+sistema_negocio.db-shm
+sistema_negocio.db-wal
+*.db
+*.db-shm
+*.db-wal
+backups/
+.tmp_restore_*
+
+# Registros
+sistema.log
+actualizacion.log
+*.log
+
+# Compilacion y distribucion
+build/
+dist/
+__pycache__/
+*.pyc
+
+# Archivos temporales de edicion
+*.tmp
+*.bak

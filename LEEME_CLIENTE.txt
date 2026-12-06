@@ -1,0 +1,38 @@
+SHEKEN DRINKS - SISTEMA DE KIOSCO
+==================================
+
+INSTALACION
+-----------
+1. Copia esta carpeta completa a una ubicacion con permisos de escritura,
+   por ejemplo:  C:\ShekenDrinks
+   No la pongas dentro de "Archivos de programa" (Program Files).
+
+2. Abre ShekenDrinks.exe con doble clic.
+
+3. La primera vez se crea automaticamente la base de datos
+   sistema_negocio.db en esta misma carpeta.
+
+4. Crea una contrasena de administrador cuando el sistema la pida.
+   Guardala en un lugar seguro.
+
+ACTUALIZACIONES
+---------------
+- La aplicacion puede avisarte cuando hay una version nueva.
+- Si aceptas, se descarga, se verifica y se instala sola al cerrar.
+- La base de datos NO se borra ni se reemplaza al actualizar.
+- Las copias de seguridad se guardan en la carpeta "backups".
+- Si Windows muestra un aviso de SmartScreen por ser un programa nuevo,
+  elegi "Mas informacion" y luego "Ejecutar de todas formas".
+
+COPIAS DE SEGURIDAD
+-------------------
+- El sistema crea una copia diaria automatica en la carpeta "backups".
+- Conviene configurar una segunda copia en otro disco desde:
+  Archivo -> Configurar copias de seguridad y otro disco...
+
+SOPORTE
+-------
+- Registro de errores: sistema.log
+- Registro de actualizaciones: actualizacion.log
+- Version anterior del ejecutable (si hubo una actualizacion):
+  ShekenDrinks_anterior.exe

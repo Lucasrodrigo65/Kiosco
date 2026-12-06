@@ -1,0 +1,5 @@
+{
+  "url_version": "https://github.com/Lucasrodrigo65/Kiosco/releases/latest/download/version.json",
+  "verificar_al_iniciar": true,
+  "timeout_segundos": 10
+}
