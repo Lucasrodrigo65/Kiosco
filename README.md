@@ -76,7 +76,7 @@ Requisitos solo para publicar (el cliente no instala nada):
 python -m pip install --upgrade pyinstaller
 ```
 
-Opcional, para automatizar la subida a GitHub: [GitHub CLI](https://cli.github.com/) instalado y autenticado con `gh auth login`.
+Opcional: [GitHub CLI](https://cli.github.com/) instalado con `gh auth login`. Si no está, `--publicar` usa la API de GitHub con las credenciales que git ya tiene guardadas (basta con haber hecho `git push` alguna vez).
 
 ### Forma automática
 
@@ -90,7 +90,8 @@ Ese comando:
 2. Compila `dist\ShekenDrinks.exe`.
 3. Calcula el SHA-256 y genera `dist\version.json`.
 4. Genera `dist\actualizacion.json` con la dirección estable de GitHub.
-5. Crea el release `v1.0.1` y sube el `.exe` y el `version.json`.
+5. Arma `dist\ShekenDrinks_instalacion_1.0.1.zip` (exe + config + `LEEME.txt`) para clientes nuevos.
+6. Crea el release `v1.0.1` y sube el `.exe`, el `version.json` y el ZIP. Si el release ya existe, reemplaza los archivos.
 
 Sin `--publicar` solo genera los archivos y muestra los pasos para subirlos a mano.
 
@@ -106,7 +107,7 @@ Sin `--publicar` solo genera los archivos y muestra los pasos para subirlos a ma
 
 4. En GitHub, entrá a **Releases → Draft a new release**.
 5. Creá el tag `v1.0.1`.
-6. Subí `dist\ShekenDrinks.exe` y `dist\version.json` como archivos del release.
+6. Subí `dist\ShekenDrinks.exe`, `dist\version.json` y `dist\ShekenDrinks_instalacion_1.0.1.zip` como archivos del release.
 7. Publicá el release.
 
 El repositorio debe ser **público** para que la app pueda descargar sin usuario ni contraseña. El código de la app queda visible si el repositorio es público; si querés mantenerlo privado, se puede alojar `version.json` y el `.exe` en cualquier servidor HTTPS propio.
