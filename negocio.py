@@ -48,7 +48,7 @@ LOG_FILE = BASE_DIR / "sistema.log"
 
 APP_NAME = "Sheken drinks"
 APP_SUBTITLE = "Sistema de kiosco"
-APP_VERSION = "1.0.0"
+APP_VERSION = "1.0.1"
 
 DEFAULT_RETENCION_DIARIOS = 45
 DEFAULT_RETENCION_EVENTOS = 25
@@ -3577,7 +3577,8 @@ class SistemaKiosco:
             f"{APP_NAME} · {APP_SUBTITLE}\n\n"
             f"Versión: {APP_VERSION}\n"
             "Punto de venta, inventario, promos, envases y contabilidad.\n"
-            "Hecho con Python y Tkinter.\n\n"
+            "Hecho con Python y Tkinter.\n"
+            "Para actualizar: Herramientas → Buscar actualizaciones...\n\n"
             f"Base de datos: {DB_FILE.name}\n"
             f"Carpeta: {BASE_DIR}",
             parent=self.root,
