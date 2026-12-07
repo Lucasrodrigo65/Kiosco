@@ -18,7 +18,9 @@ INSTALACION
 ACTUALIZACIONES
 ---------------
 - La aplicacion puede avisarte cuando hay una version nueva.
-- Si aceptas, se descarga, se verifica y se instala sola al cerrar.
+- Si aceptas, se descarga, se verifica y se instala sola
+  (se reinicia en ese momento o al cerrar la aplicacion).
+- Si elegi "No", te vuelve a preguntar mas adelante.
 - La base de datos NO se borra ni se reemplaza al actualizar.
 - Las copias de seguridad se guardan en la carpeta "backups".
 - Si Windows muestra un aviso de SmartScreen por ser un programa nuevo,

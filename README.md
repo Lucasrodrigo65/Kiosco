@@ -44,7 +44,8 @@ La aplicación puede consultar un archivo `version.json` publicado en internet y
 - **Al abrir** (si está activado) consulta en segundo plano, sin frenar la caja.
 - **Herramientas → Buscar actualizaciones...** consulta manualmente.
 - Si aceptás, descarga el `.exe`, verifica su **SHA-256**, crea una copia de seguridad y se reinicia con la versión nueva.
-- Si decís **No**, la actualización queda pendiente y se instala al cerrar la aplicación.
+- Si en el aviso elegís **No**, la aplicación vuelve a preguntar más adelante.
+- Si ya descargaste la versión y preferís no reiniciar en ese momento, se instala sola al cerrar.
 - Si en el aviso automático elegís **Cancelar**, se omite esa versión hasta que salga otra.
 - **La base de datos, los productos y las copias de seguridad no se tocan.**
 - Si algo falla, queda `ShekenDrinks_anterior.exe` para volver atrás y `actualizacion.log` con el detalle.
@@ -55,7 +56,7 @@ La dirección se guarda en `actualizacion.json`, al lado del ejecutable:
 
 ```json
 {
-  "url_version": "https://github.com/USUARIO/REPO/releases/latest/download/version.json",
+  "url_version": "https://github.com/Lucasrodrigo65/Kiosco/releases/latest/download/version.json",
   "verificar_al_iniciar": true,
   "timeout_segundos": 10
 }
@@ -80,7 +81,7 @@ Opcional, para automatizar la subida a GitHub: [GitHub CLI](https://cli.github.c
 ### Forma automática
 
 ```bash
-python publicar_version.py --version 1.0.1 --repo USUARIO/REPO --notas "Se agregó la solapa Envases" --build --publicar
+python publicar_version.py --version 1.0.1 --repo Lucasrodrigo65/Kiosco --notas "Se agregó la solapa Envases" --build --publicar
 ```
 
 Ese comando:
@@ -100,7 +101,7 @@ Sin `--publicar` solo genera los archivos y muestra los pasos para subirlos a ma
 3. Generá los archivos:
 
    ```bash
-   python publicar_version.py --version 1.0.1 --repo USUARIO/REPO --notas "Novedades"
+   python publicar_version.py --version 1.0.1 --repo Lucasrodrigo65/Kiosco --notas "Novedades"
    ```
 
 4. En GitHub, entrá a **Releases → Draft a new release**.
@@ -116,7 +117,7 @@ El repositorio debe ser **público** para que la app pueda descargar sin usuario
 {
   "version": "1.0.1",
   "archivo": "ShekenDrinks.exe",
-  "url": "https://github.com/USUARIO/REPO/releases/download/v1.0.1/ShekenDrinks.exe",
+  "url": "https://github.com/Lucasrodrigo65/Kiosco/releases/download/v1.0.1/ShekenDrinks.exe",
   "sha256": "hash de 64 caracteres",
   "tamano": 12345678,
   "fecha": "2026-12-06 12:00:00",
